@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Operación Pijao: Resistencia del Magdalena — Videojuego 2D Run and Gun ambientado en el Tolima, Colombia. Desarrollado en Unity por estudiantes de la Universidad de Ibagué.">
+  <meta property="og:title" content="Operación Pijao: Resistencia del Magdalena">
+  <meta property="og:description" content="Un Run & Gun 2D ambientado en el Tolima del año 2042. Libera a Ibagué de La Orden del Cóndor Negro.">
+  <meta property="og:image" content="assets/images/logo.png">
+  <title>Operación Pijao — Resistencia del Magdalena</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#inicio" class="nav-logo">Operación Pijao</a>
+    <div class="nav-links">
+      <a href="#historia">Historia</a>
+      <a href="#videos">Videos</a>
+      <a href="#mecanicas">Mecánicas</a>
+      <a href="#mundos">Mundos</a>
+      <a href="#galeria">Assets</a>
+      <a href="#equipo">Equipo</a>
+      <a href="https://www.instagram.com/operacion.pijao" target="_blank">Instagram</a>
+      <a href="https://discord.gg/QBNzZMWD" target="_blank" class="nav-discord">Discord</a>
+    </div>
+    <div class="nav-hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <img src="assets/images/logo.png" class="hero-logo" alt="Operación Pijao">
+    <div class="hero-tagline">Resistencia del Magdalena</div>
+    <div class="hero-year">Colombia — 2042 — Run & Gun 2D</div>
+    <div class="hero-btns">
+      <a href="#videos" class="btn btn-primary">Ver Gameplay</a>
+      <a href="#historia" class="btn btn-outline">La Historia</a>
+    </div>
+  </div>
+  <div class="scroll-hint">↓ Descubre más</div>
+</section>
+
+<!-- HISTORIA -->
+<section class="historia" id="historia">
+  <div class="container">
+    <div class="historia-grid">
+      <div class="fade-left">
+        <div class="s-tag">Lore</div>
+        <div class="s-title">El Tolima<br>en llamas</div>
+        <div class="s-line"></div>
+        <p>Año <span class="hl">2042</span>. El departamento del Tolima ha caído bajo el control total de <span class="hl">La Orden del Cóndor Negro</span> — una organización paramilitar que descubrió una fuente de energía ancestral en territorio Pijao.</p>
+        <p>El artefacto, conocido como <span class="hl">El Corazón del Jaguar</span>, alimenta el <span class="hl">Sistema Jaguar</span>: drones autónomos, blindados mecanizados y torres defensivas que convierten el Tolima en un laboratorio militar cerrado.</p>
+        <p>Solo un hombre puede detenerlos. <span class="hl">Santiago "Santo" Ramírez</span> — ex fuerzas especiales — regresa cuando su hermano arqueólogo desaparece. Lo que comienza como un rescate personal se convierte en una guerra de liberación regional.</p>
+      </div>
+      <div class="chars fade-right">
+        <div class="char-card">
+          <img src="assets/images/santo.png" class="char-img" alt="Santo">
+          <div>
+            <div class="char-name">Santiago "Santo" Ramírez</div>
+            <div class="char-role">Protagonista — Jugador</div>
+            <div class="char-desc">Ex fuerzas especiales nacido en Ibagué. Cinta roja, AK-47 y la determinación de liberar su tierra.</div>
+          </div>
+        </div>
+        <div class="char-card">
+          <img src="assets/images/huelen.png" class="char-img" alt="HUELEN">
+          <div>
+            <div class="char-name" style="color:#CC4444">HUELEN</div>
+            <div class="char-role">Jefe Final — Mundo 1</div>
+            <div class="char-desc">Mutante zombie con Gatling gun integrado y núcleo de lava. Emerge al limpiar todas las zonas.</div>
+          </div>
+        </div>
+        <div class="char-card">
+          <img src="assets/images/zombie.png" class="char-img" alt="Soldado OCN">
+          <div>
+            <div class="char-name" style="color:#999">Soldado OCN</div>
+            <div class="char-role">Enemigo — Horda</div>
+            <div class="char-desc">Agentes de La Orden del Cóndor Negro. Llegan en oleadas cada vez más intensas y rápidas.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="videos" id="videos">
+  <div class="container">
+    <div class="s-tag fade-up">En acción</div>
+    <div class="s-title fade-up">Videos del juego</div>
+    <div class="s-line fade-up"></div>
+    <div class="videos-intro fade-up">
+      <p>Desde el menú principal hasta la cinemática del Vitafer — mira el juego en acción. Todos los videos fueron generados con IA y desarrollados en Unity 6.</p>
+    </div>
+    <div class="video-tabs fade-up">
+      <button class="video-tab active" id="tab-gameplay" onclick="showVideo('gameplay')">Gameplay</button>
+      <button class="video-tab" id="tab-menu" onclick="showVideo('menu')">Menú Principal</button>
+      <button class="video-tab" id="tab-vitafer" onclick="showVideo('vitafer')">Vitafer</button>
+      <button class="video-tab" id="tab-gameover" onclick="showVideo('gameover')">Game Over</button>
+    </div>
+    <div class="video-panels fade-up">
+      <div class="video-panel active" id="panel-gameplay">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/QH_JNCT4krA" title="Operación Pijao — Gameplay" allowfullscreen></iframe>
+        </div>
+        <div class="video-caption">Cinemática de introducción — Santo cae del avión sobre Ibagué destruida</div>
+      </div>
+      <div class="video-panel" id="panel-menu">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/_uQ7RoxaEvg" title="Operación Pijao — Menú Principal" allowfullscreen></iframe>
+        </div>
+        <div class="video-caption">Menú principal con sistema de login — registro de jugadores via backend ViBa</div>
+      </div>
+      <div class="video-panel" id="panel-vitafer">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/rbBXOs41N4s" title="Operación Pijao — Vitafer" allowfullscreen></iframe>
+        </div>
+        <div class="video-caption">Cinemática del Vitafer-L — el potenciador más poderoso del juego</div>
+      </div>
+      <div class="video-panel" id="panel-gameover">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/n7YYu2pyVOU" title="Operación Pijao — Game Over" allowfullscreen></iframe>
+        </div>
+        <div class="video-caption">Pantalla de Game Over — las calles de Ibagué tomadas por los zombies</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MECANICAS -->
+<section class="mecanicas" id="mecanicas">
+  <div class="container">
+    <div class="s-tag fade-up">Cómo se juega</div>
+    <div class="s-title fade-up">Mecánicas</div>
+    <div class="s-line fade-up"></div>
+    <div class="mec-grid">
+      <div class="mec-card fade-up">
+        <img src="assets/images/santo.png" class="mec-icon" alt="">
+        <div class="mec-title">Run & Gun</div>
+        <div class="mec-desc">Disparo con munición limitada, recarga táctica animada y apuntado libre con el mouse. 30 balas por cargador.</div>
+        <span class="mec-badge">Tecla R para recargar</span>
+      </div>
+      <div class="mec-card fade-up">
+        <img src="assets/images/vitafer.png" class="mec-icon" alt="">
+        <div class="mec-title">Sistema Vitafer</div>
+        <div class="mec-desc">Solo aparece una vez por nivel. Dropado por un zombie portador aleatorio. Úsalo cuando más lo necesites — presiona F.</div>
+        <span class="mec-badge">+Vida · Fuego ∞ · Daño x2</span>
+      </div>
+      <div class="mec-card fade-up">
+        <img src="assets/images/tnt.png" class="mec-icon" alt="">
+        <div class="mec-title">Barriles TNT</div>
+        <div class="mec-desc">Explosiones en cadena que eliminan hordas enteras. Dispárale a un barril y observa la reacción en cadena.</div>
+        <span class="mec-badge">Radio 5 unidades</span>
+      </div>
+      <div class="mec-card fade-up">
+        <img src="assets/images/barricada.png" class="mec-icon" alt="">
+        <div class="mec-title">Zonas y Hordas</div>
+        <div class="mec-desc">5 zonas con dificultad escalada. Barricadas físicas bloquean el avance hasta eliminar cada oleada completa.</div>
+        <span class="mec-badge">5 zonas · Dificultad progresiva</span>
+      </div>
+      <div class="mec-card fade-up">
+        <img src="assets/images/carrito.png" class="mec-icon" alt="">
+        <div class="mec-title">Carrito de Avena</div>
+        <div class="mec-desc">El carrito de avena callejero guarda el Vitafer-L. Un guiño a la cultura popular del Tolima en medio de la guerra.</div>
+        <span class="mec-badge">Identidad cultural</span>
+      </div>
+      <div class="mec-card fade-up">
+        <img src="assets/images/huelen.png" class="mec-icon" alt="">
+        <div class="mec-title">Jefe Final HUELEN</div>
+        <div class="mec-desc">Emerge de la pared al limpiar todas las zonas. Múltiples fases de ataque y patrones adaptativos por porcentaje de vida.</div>
+        <span class="mec-badge">Multi-fase · Adaptativo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MUNDOS -->
+<section class="mundos" id="mundos">
+  <div class="container">
+    <div class="s-tag fade-up">Niveles</div>
+    <div class="s-title fade-up">Mundos</div>
+    <div class="s-line fade-up"></div>
+    <div class="mundos-list fade-up">
+      <div class="mundo">
+        <div class="mundo-num">01</div>
+        <div>
+          <div class="mundo-name">Ibagué Intervenida</div>
+          <div class="mundo-desc">Las calles destruidas de la capital musical del Tolima. 5 zonas de combate urbano con barricadas, TNT y el jefe HUELEN.</div>
+          <div class="mundo-tags">
+            <span class="tag">5 Zonas</span>
+            <span class="tag">Barricadas</span>
+            <span class="tag">TNT</span>
+            <span class="tag">Vitafer</span>
+            <span class="tag">HUELEN</span>
+          </div>
+        </div>
+        <div class="estado">
+          <div class="estado-done">✓ Completado</div>
+          <div class="estado-bar"><div class="estado-fill" style="width:100%"></div></div>
+        </div>
+      </div>
+      <div class="mundo">
+        <div class="mundo-num">02</div>
+        <div>
+          <div class="mundo-name">Nevado del Tolima</div>
+          <div class="mundo-desc">Alta montaña con condiciones extremas. Plataformas dinámicas, caída de rocas y enemigos camuflados en la nieve.</div>
+          <div class="mundo-tags">
+            <span class="tag">Plataformas</span>
+            <span class="tag">Terreno vertical</span>
+            <span class="tag">Clima extremo</span>
+          </div>
+        </div>
+        <div class="estado">
+          <div class="estado-wip">En desarrollo</div>
+          <div class="estado-bar"><div class="estado-fill" style="width:35%"></div></div>
+        </div>
+      </div>
+      <div class="mundo">
+        <div class="mundo-num">03</div>
+        <div>
+          <div class="mundo-name">Ribera del Magdalena</div>
+          <div class="mundo-desc">Combate en plataformas flotantes sobre el río Magdalena. Scroll forzado y movimiento continuo sobre el agua.</div>
+          <div class="mundo-tags">
+            <span class="tag">Scroll forzado</span>
+            <span class="tag">Plataformas flotantes</span>
+            <span class="tag">Combate naval</span>
+          </div>
+        </div>
+        <div class="estado">
+          <div class="estado-pronto">Próximamente</div>
+          <div class="estado-bar"><div class="estado-fill" style="width:5%"></div></div>
+        </div>
+      </div>
+      <div class="mundo">
+        <div class="mundo-num">04</div>
+        <div>
+          <div class="mundo-name">Ruinas Pijao — Reactor Jaguar</div>
+          <div class="mundo-desc">Ambiente híbrido ancestral-tecnológico. El Corazón del Jaguar. Jefe final con múltiples fases y el clímax de la historia.</div>
+          <div class="mundo-tags">
+            <span class="tag">Jefe multi-fase</span>
+            <span class="tag">Ancestral + Tech</span>
+            <span class="tag">Final del juego</span>
+          </div>
+        </div>
+        <div class="estado">
+          <div class="estado-pronto">Próximamente</div>
+          <div class="estado-bar"><div class="estado-fill" style="width:0%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria" id="galeria">
+  <div class="container">
+    <div class="s-tag fade-up">Arte del juego</div>
+    <div class="s-title fade-up">Assets & Arte</div>
+    <div class="s-line fade-up"></div>
+    <div class="galeria-grid fade-up">
+      <div class="galeria-card">
+        <img src="assets/images/santo.png" class="galeria-img" alt="Santo Idle">
+        <div class="galeria-label">Santo — Idle</div>
+      </div>
+      <div class="galeria-card">
+        <img src="assets/images/huelen.png" class="galeria-img" alt="HUELEN">
+        <div class="galeria-label">HUELEN</div>
+      </div>
+      <div class="galeria-card">
+        <img src="assets/images/zombie.png" class="galeria-img" alt="Zombie OCN">
+        <div class="galeria-label">Zombie OCN</div>
+      </div>
+      <div class="galeria-card">
+        <img src="assets/images/vitafer.png" class="galeria-img" alt="Vitafer-L">
+        <div class="galeria-label">Vitafer-L</div>
+      </div>
+      <div class="galeria-card">
+        <img src="assets/images/carrito.png" class="galeria-img" alt="Carrito Avena">
+        <div class="galeria-label">Carrito Avena</div>
+      </div>
+      <div class="galeria-card">
+        <img src="assets/images/tnt.png" class="galeria-img" alt="Barriles TNT">
+        <div class="galeria-label">Barriles TNT</div>
+      </div>
+      <div class="galeria-card">
+        <img src="assets/images/barricada.png" class="galeria-img" alt="Barricada">
+        <div class="galeria-label">Barricada</div>
+      </div>
+      <div class="galeria-card">
+        <img src="assets/images/suelo.png" class="galeria-img" alt="Suelo">
+        <div class="galeria-label">Suelo Ibagué</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPO -->
+<section class="equipo" id="equipo">
+  <div class="container">
+    <div class="s-tag fade-up">Desarrolladores</div>
+    <div class="s-title fade-up">Equipo</div>
+    <div class="s-line fade-up"></div>
+    <div class="equipo-grid fade-up">
+      <div class="eq-card">
+        <div class="eq-av"><img src="assets/images/carlos.jpg" alt="Carlos"></div>
+        <div class="eq-name">Carlos Fernando Cáceres Guzmán</div>
+        <div class="eq-code">Código: 2220231131</div>
+        <div class="eq-uni">Universidad de Ibagué</div>
+      </div>
+      <div class="eq-card">
+        <div class="eq-av"><img src="assets/images/felipe.jpg" alt="Felipe"></div>
+        <div class="eq-name">Felipe Báez Tobar</div>
+        <div class="eq-code">Código: 2220231032</div>
+        <div class="eq-uni">Universidad de Ibagué</div>
+      </div>
+      <div class="eq-card">
+        <div class="eq-av"><img src="assets/images/juan.jpg" alt="Juan"></div>
+        <div class="eq-name">Juan Esteban Bonilla Loaiza</div>
+        <div class="eq-code">Código: 2220231049</div>
+        <div class="eq-uni">Universidad de Ibagué</div>
+      </div>
+    </div>
+    <div class="dedicatoria fade-up">
+      <blockquote>"Dedicado al Profesor Marco Fidel Sanabria"</blockquote>
+      <cite>Por el framework ViBa y la guía técnica durante el desarrollo — Proyecto de Videojuegos · Universidad de Ibagué · 2026</cite>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Operación Pijao</div>
+    <div class="footer-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#historia">Historia</a>
+      <a href="#videos">Videos</a>
+      <a href="#equipo">Equipo</a>
+      <a href="https://www.instagram.com/operacion.pijao" target="_blank">Instagram</a>
+      <a href="https://discord.gg/QBNzZMWD" target="_blank">Discord</a>
+    </div>
+    <div class="footer-copy">© 2026 Operación Pijao: Resistencia del Magdalena — Universidad de Ibagué, Tolima, Colombia</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
